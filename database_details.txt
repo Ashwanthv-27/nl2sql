@@ -1,0 +1,153 @@
+Database Overview
+
+Database Contains 3 Tables:
+
+1. manager_details_table
+
+2. main_survey_table
+
+3. final_engagement_score_table
+
+Table 1: manager_details_table
+
+Columns:
+
+* Supervisory Organization Manager
+
+*  Supervisory Organization Manager Email Address
+
+* Org Level 02, Org Level 03, Org Level 04, Org Level 05, Org Level 06
+
+* Org Level 07, Org Level 08, Org Level 09
+
+* Supervisory Org ID
+
+* Supervisory Organization
+
+* Location - Primary
+
+* SO Layer
+
+* Supervisory Organization Manager ID
+
+* 
+
+* Sample data:
+
+* 0 A Mohamed Kashif (70202171)Mohamed.Kashif@philips.comBusiness Precision Diagnostic MR (Bert van Meur...PD Business Unit Magnetic Resonance (Ioannis P...PD MR R&D Gerhish Kumar Balakrishnan (22954309)PD MR R&D System Verification Navigation Verification (P...PD MR R&D SIV Verification Bangalore (A Moham...NoneNoneNone35008424PD MR R&D SIV Verification BangaloreBangalore-Karnataka-India-Business Hub6
+
+Table 2: main_survey_table
+
+Columns (extensive list):
+
+* Year, HalfYear, SO2_Targets
+
+* Abbreviated_Names_for_Org_Level_02
+
+* Org_Till_Level_5, SO_Name, SO ID
+
+* Org_level_02_before_Abbreviation
+
+* Country, Business_Visit_Place_Name, Business_Visit_Country
+
+* Country_Benchmark
+
+* Org_level_02 through Org_level_10
+
+* New_Org_level_02 through New_Org_level_10
+
+* Employment_Category, Function_Type, Pay_Group_-_Country
+
+* Company_Code, Gender, HR_Manager_GEID
+
+* Tenure_bracket, Age_bracket, Manufacturing_Site
+
+* Line_Manager_Email_Address, HR_Business_Partner
+
+* Manufacturing_Workers, Job_Family, Compensation_Grade
+
+* Clerical, HR_Manager_Email, Is_People_Leader
+
+* Line_Manager_GEID, Line_Manager_Name
+
+* Survey response columns with various engagement questions (visible in long text):
+
+   * "My work gives me a feeling of personal accomplishment"
+
+   * "Philips inspires me to do my best work"
+
+   * "I am proud to work for Philips"
+
+   * "I am confident in the future success of Philips"
+
+   * "I have confidence in Philips business strategy"
+
+   * Questions about manager relationships, feedback, and organizational culture
+
+   * Questions about safety, quality, patient-centricity
+
+   * Process improvement questions
+
+* Sample data of few columns - 2024H2ISCISCISC>>>>>ISC Computed Tomography/AMI>>>>>Plann...OMM Suzhou Systems 135008432-0Integrated Supply ChainChinaSuzhou...5.0(followed by many survey response columns) The table shows 1 row × 133 columns at the bottom.
+
+Table 3: final_engagement_score_table
+
+Columns:
+
+* SO_ID_USER, SO_LEVEL_USER, Year, HalfYear
+
+* responses, Collaboration
+
+* Confidence_in_Future_Success
+
+* Culture_of_Quality_and_Patient_Safety
+
+* Customer_Experience_Items
+
+* Energy,Connect&_Growth_within_the_Organization
+
+* Engagement (appears to be a composite score)
+
+* Engagement_Drivers
+
+* Growth_&_Development
+
+* Inclusion,Diversity&_Belonging
+
+* Innovation
+
+* Leadership_Ask
+
+* Orientation_towards_Customer_and_Competition
+
+* Our_plan_-_Hearing_sustainable_results
+
+* Our_plan_-_Patients/customers_just_to_keep_up_with_it
+
+* Processes
+
+* Well-being_and_Work-Life_Rhythm
+
+* Various engagement metric columns with decimal scores (0-1 range):
+
+   * "philips is organized in a way effectively serve its customers"
+
+   * "philips' processes, systems, data and competencies enable me to do my job effectively"
+
+   * "the communication i receive regarding patient safety and quality is comprehensive"
+
+   * "the organizational changes introduced will enable us to be successful"
+
+   * "the training provided to me enhances my capability"
+
+   * "we collaborate across different departments and groups to meet customer needs"
+
+   * "we learn from the review of quality regulatory events"
+
+   * "we set clear standards for product, services and solutions, patient safety & quality at philips"
+
+* SO_BELOW, SO_LEADER
+
+* USERSO_LEVEL_USERYearHalfYearresponsesCollaborationConfidence_in_Future_SuccessCulture_of_Quality_and_Patient_SafetyCustomer_Experience_ItemsEnergy_Connect_&_Growth_within_the_Organization...SO_BELOWSO_LEADER0041952024H2180.750.530.8558330.7933330.668...[100041912_F, 350174242_F, ...][10011042_F, 35018774_F, 50055078]
+
+The above is my db and its table details for your reference
